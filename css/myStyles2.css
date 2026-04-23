@@ -1,0 +1,121 @@
+.image-box {
+    padding: 20px;
+    border: 4px solid black;
+    margin: 40px auto;
+    background-color: lightgray;
+    width: fit-content;
+    text-align: center;
+}
+
+.image-box img {
+    display: block;
+    width: 560px;
+}
+
+.video-box {
+    padding: 20px;
+    border: 4px solid black;
+    margin: 40px auto;
+    background-color: lightgray;
+    width: fit-content;
+    text-align: center;
+}
+
+.tableau-box {
+    padding: 20px;
+    border: 4px solid black;
+    margin: 40px auto;
+    background-color: lightgray;
+    width: 90%;
+    max-width: 800px;
+}
+
+.ScratchText {
+    text-align: center;
+    text-decoration: underline;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+
+.ScratchHeader {
+    background-image: url(../assets/img/WebDevBackground.jpg);
+    background-size: cover;        
+    background-position: center;   
+    height: 300px;                 
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;       
+    align-items: center;           
+
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+}
+
+body {
+    background-color: lightgrey;
+    color: #333333;
+}
+
+.ScratchFooter {
+    background-image: url("../assets/img/WebDevBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+.Anchor{
+    color: white;
+    margin: 15px;
+}
+
+.Summary {
+    align-items: center;
+    text-align: center;
+    color: #333333;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: larger;
+    border: 4px solid black;
+    margin: 80px;
+}
+
+.Summary ol,
+.Summary ul {
+    display: inline-block;   
+    text-align: left;        
+}
+
+.top-nav {
+    background-color: #333333;
+    padding: 10px 0;
+}
+
+.top-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.top-nav a:hover {
+    color: darkgray;
+}
